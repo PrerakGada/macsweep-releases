@@ -6,9 +6,9 @@ Cleanup, storage inspection and security checks for your Mac, by Engaze.
 
 ## Download
 
-The first release is **0.1.0 alpha**, for Apple Silicon Macs running macOS 26 or newer.
+The current release is **0.1.1 alpha**, for Apple Silicon Macs running macOS 26 or newer.
 
-[Download MacSweep 0.1.0](https://github.com/PrerakGada/macsweep-releases/releases/download/v0.1.0/MacSweep-0.1.0.dmg)
+[Download MacSweep 0.1.1](https://github.com/PrerakGada/macsweep-releases/releases/download/v0.1.1/MacSweep-0.1.1.dmg)
 
 Open the disk image and drag MacSweep to Applications. The app and disk image are Developer ID signed and notarized by Apple.
 
