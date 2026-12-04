@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>MacSweep</title>
+    <link>https://macsweep.prerakgada.in/</link>
+    <description>MacSweep updates</description>
+    <language>en</language>
+    <item>
+      <title>MacSweep 0.1.1 (alpha)</title>
+      <pubDate>Fri, 04 Dec 2026 10:20:13 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/macsweep-releases/releases/tag/v0.1.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>MacSweep 0.1.1 alpha</h3>
+<p>MacSweep 0.1.1 adds automatic in-app updates powered by Sparkle 2.10 so installed copies stay up to date without manual downloads.</p>
+<h3>What's new</h3>
+<ul><li><strong>Automatic beta self-updates (Sparkle 2.10):</strong> Installed copies check for updates shortly after launch and hourly in the background, download verified EdDSA-signed updates quietly, and install on quit or when you choose to restart.</li><li><strong>Main window update banner and sidebar card:</strong> When an update is ready, MacSweep surfaces a prominent top banner and sidebar card with one-click <strong>Restart to Update</strong> / <strong>Update Now</strong> actions.</li><li><strong>App menu and menu-bar status badges:</strong> The <strong>MacSweep</strong> app menu and optional menu-bar status item display an update badge (accent dot on the menu-bar glyph, updated tooltip, and top update row) whenever a newer release is available.</li><li><strong>Settings controls:</strong> <strong>Settings › General</strong> adds an <strong>Updates</strong> section to configure automatic checks and downloads, and <strong>Settings › About</strong> adds an update status callout, <strong>Check for Updates…</strong>, and Sparkle licence notices.</li></ul>
+<h3>Install and upgrade</h3>
+<p>Existing <strong>0.1.0</strong> users need to update manually once — either download <strong>MacSweep-0.1.1.dmg</strong>, open it and drag MacSweep to Applications, or upgrade with Homebrew (<code>brew upgrade --cask prerakgada/tap/macsweep</code>). Future releases will update automatically in-app.</p>
+<p>For fresh installs with Homebrew, run <code>brew install --cask prerakgada/tap/macsweep</code>.</p>
+<p>Requires Apple Silicon and macOS 26 or newer. The app and disk image are Developer ID signed and notarized by Apple.</p>
+<h3>Privacy and feedback</h3>
+<p>Scan results remain on your Mac. Installed copies check the public update feed (<code>macsweep-releases/appcast.xml</code>) on GitHub when automatic update checks are enabled, and only go online otherwise for feedback you explicitly send.</p>
+<p>Source code remains private. Copyright 2026 Engaze.</p>]]></description>
+      <enclosure url="https://github.com/PrerakGada/macsweep-releases/releases/download/v0.1.1/MacSweep-0.1.1.zip" length="17225740" type="application/octet-stream" sparkle:edSignature="loBsjJZ3E93N9ylv028mm6/xZcYLmpfLuzcGwdieZasbOInL76zBrG1YNLXMc7BwqrZZyEYFxOD4XjSjI1vaDA=="/>
+    </item>
+  </channel>
+</rss>
