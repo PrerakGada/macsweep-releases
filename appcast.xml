@@ -6,24 +6,24 @@
     <description>MacSweep updates</description>
     <language>en</language>
     <item>
-      <title>MacSweep 0.1.2 (alpha)</title>
-      <pubDate>Fri, 18 Dec 2026 03:28:36 GMT</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>MacSweep 0.1.3 (alpha)</title>
+      <pubDate>Thu, 24 Dec 2026 22:56:58 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/macsweep-releases/releases/tag/v0.1.2</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>MacSweep 0.1.2 alpha</h3>
-<p>MacSweep 0.1.2 shows what is inside <strong>System &amp; hidden</strong> in Storage Map, and makes cleaning in Cleanup faster.</p>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/macsweep-releases/releases/tag/v0.1.3</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>MacSweep 0.1.3 alpha</h3>
+<p>MacSweep 0.1.3 adds a one-time background helper (no repeated password prompts), progressive live Blocks and Bubbles scanning in Storage Map, and safe unlocking for heavy developer and admin folders.</p>
 <h3>What's new</h3>
-<ul><li><strong>See inside System &amp; hidden.</strong> Click the System &amp; hidden row in Storage Map (or its info button) to see what fills it: the hidden macOS startup and recovery volumes, virtual memory, other volumes on the same disk, local snapshots, and the folders MacSweep could not read.</li><li><strong>Folders that need Full Disk Access</strong> are listed by name, with a button that opens the right System Settings page and a Map Again button.</li><li><strong>Measure with Password.</strong> Root-only folders (other accounts' home folders, system databases) and the data volume's own system folders (Spotlight index, saved versions, update files) can be measured with your administrator password. Their sizes show in a list you can expand and reveal in Finder. Measuring only reads; nothing is changed.</li><li><strong>Cleanup cleans in place.</strong> Each Cleanup card now cleans on its own with progress inside the card, while the other cards stay usable. Results stay on the grid, and a Rescan button is in the top bar.</li></ul>
+<ul><li><strong>One-time background helper.</strong> Turn on MacSweep's background helper once from Storage Map or Settings (General → Administrator access) and approve it in macOS Login Items &amp; Extensions. Once active, full-disk scans, system cleanups, root-owned removals and maintenance tasks run without asking for your password every time.</li><li><strong>Hidden and admin-only space inside Blocks and Bubbles.</strong> With the helper active, Storage Map maps root-only folders and startup-disk System Data directly into the interactive Blocks and Bubbles map instead of leaving them in a text-only popup. One-off password measurements also merge into the map with a <strong>View in Blocks</strong> button.</li><li><strong>Instant progressive scanning.</strong> Storage Map now maps top-level folders first and opens interactive Blocks and Bubbles within about a second while deeper folders continue scanning in the background, keeping whichever folder you have opened and updating sizes live.</li><li><strong>Admin removal, unlockable heavy folders and a cleaner sidebar.</strong> Top-level browsable folders (Users, Library, Applications, Homebrew) now show a clean open arrow instead of "Protected". Admin-owned clutter can be selected and removed via the helper, and heavy developer or VM folders (AI models, Docker disks, simulators, virtual machines, Python environments, code repositories) can be explicitly unlocked after a warning. Core macOS files, Keychains, SSH keys, Mail, Messages, Photos and iCloud Drive remain strictly locked.</li></ul>
 <h3>Install and upgrade</h3>
-<p>Installed copies of 0.1.1 update by themselves. From 0.1.0, download <strong>MacSweep-0.1.2.dmg</strong> and drag MacSweep to Applications, or run <code>brew upgrade --cask prerakgada/tap/macsweep</code>.</p>
+<p>Installed copies of 0.1.1 and 0.1.2 update by themselves. From 0.1.0, download <strong>MacSweep-0.1.3.dmg</strong> and drag MacSweep to Applications, or run <code>brew upgrade --cask prerakgada/tap/macsweep</code>.</p>
 <p>For fresh installs with Homebrew, run <code>brew install --cask prerakgada/tap/macsweep</code>.</p>
 <p>Requires Apple Silicon and macOS 26 or newer. The app and disk image are Developer ID signed and notarized by Apple.</p>
 <h3>Privacy and feedback</h3>
 <p>Scan results remain on your Mac. Installed copies check the public update feed (<code>macsweep-releases/appcast.xml</code>) on GitHub when automatic update checks are enabled, and only go online otherwise for feedback you explicitly send.</p>
 <p>Source code remains private. Copyright 2026 Engaze.</p>]]></description>
-      <enclosure url="https://github.com/PrerakGada/macsweep-releases/releases/download/v0.1.2/MacSweep-0.1.2.zip" length="17456220" type="application/octet-stream" sparkle:edSignature="nbe57OvjNZwRgcdwojEb7vDz+gnM0XoqlJnm+KG4fyASbT7RVRBVHsFnPUSJYD/6iLLQhnb5hnH2uVaqOvnkAg=="/>
+      <enclosure url="https://github.com/PrerakGada/macsweep-releases/releases/download/v0.1.3/MacSweep-0.1.3.zip" length="19390874" type="application/octet-stream" sparkle:edSignature="B+Ke/e8TVMlZCSPab/RSV1FTEETEUdnop69z/Ec42RMIQOUeLd5qsVCseJ4ApcKiAg2zOT6AOwGhFemwLP7RAA=="/>
     </item>
   </channel>
 </rss>
